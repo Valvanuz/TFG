@@ -1,0 +1,194 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "animal",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "estado",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ganaderiaRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaFallecimiento",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "animal",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "estado",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ganaderiaRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaVenta",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "tratamiento",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "animalRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaInicioTratamiento",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "documento",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "tipoDocumento",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ganaderiaRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fecha",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "mastitis",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "mastitisActiva",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ganaderiaRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaDeteccion",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "tratamiento",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "tratamientoActivo",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ganaderiaRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaInicioTratamiento",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "mastitis",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "animalRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaDeteccion",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "animal",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "sexo",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "estado",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ganaderiaRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaNacimiento",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "animal",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "estado",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ganaderiaRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaNacimiento",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "celo",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "inseminacion",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaCelo",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "animal",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "estado",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "ganaderiaRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "fechaNacimiento",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ]
+}
